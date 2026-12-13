@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">GNZX VIP PROTECTOR</string>
+    <string name="select_an_apk">Select an Apk</string>
+    <string name="select_an_file">Select an File</string>
+    <string name="start_obfuscate">Start Obfuscate</string>
+    <string name="vip_badge">VIP</string>
+    <string name="cd_history">Build History</string>
+    <string name="cd_info">Engine Information</string>
+    <string name="cd_close">Close</string>
+</resources>

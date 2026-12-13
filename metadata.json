@@ -1,0 +1,6 @@
+{
+  "name": "GNZX VIP PROTECTOR",
+  "description": "Android APK hardening, anti-decompile DEX & ARSC binary processor, and ART performance optimizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
